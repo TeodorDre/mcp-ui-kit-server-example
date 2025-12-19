@@ -1,0 +1,15 @@
+{
+    "packages": [
+        {
+            "name": "my-ui-kit",
+            "alias": "@my-company/ui-kit",
+            "path": "./packages/ui-kit",
+            "componentsGlob": "src/components/**/*.vue",
+            "iconsGlob": "src/components/icons/**/*.vue"
+        }
+    ],
+    "aliases": {
+        "@my-company/ui-kit": "./packages/ui-kit",
+        "@my-company/utils": "./packages/utils"
+    }
+}

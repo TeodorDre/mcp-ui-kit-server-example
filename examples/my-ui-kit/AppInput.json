@@ -1,0 +1,71 @@
+{
+  "displayName": "AppInput",
+  "description": "Текстовое поле ввода с поддержкой валидации, иконок и различных типов.",
+  "package": "my-ui-kit",
+  "packageAlias": "@my-company/ui-kit",
+  "relativePath": "src/components/form/AppInput.vue",
+  "absolutePath": "/path/to/ui-kit/src/components/form/AppInput.vue",
+  "category": "form",
+  "isIcon": false,
+  "generatedAt": "2025-01-20T12:00:00.000Z",
+  "props": [
+    {
+      "name": "modelValue",
+      "type": { "name": "string" },
+      "description": "Значение поля ввода (v-model)",
+      "required": true
+    },
+    {
+      "name": "type",
+      "type": { "name": "string" },
+      "description": "Тип поля ввода",
+      "required": false,
+      "defaultValue": { "value": "'text'" },
+      "values": ["text", "email", "password", "number", "tel", "url"]
+    },
+    {
+      "name": "placeholder",
+      "type": { "name": "string" },
+      "description": "Текст-подсказка",
+      "required": false
+    },
+    {
+      "name": "disabled",
+      "type": { "name": "boolean" },
+      "description": "Заблокировать поле",
+      "required": false,
+      "defaultValue": { "value": "false" }
+    },
+    {
+      "name": "error",
+      "type": { "name": "string" },
+      "description": "Текст ошибки валидации",
+      "required": false
+    },
+    {
+      "name": "maxlength",
+      "type": { "name": "number" },
+      "description": "Максимальная длина текста",
+      "required": false
+    }
+  ],
+  "events": [
+    {
+      "name": "update:modelValue",
+      "description": "Обновление значения (для v-model)",
+      "type": { "names": ["string"] }
+    },
+    {
+      "name": "blur",
+      "description": "Потеря фокуса",
+      "type": { "names": ["FocusEvent"] }
+    }
+  ],
+  "slots": [
+    {
+      "name": "prepend",
+      "description": "Контент слева от поля ввода (иконка, текст)"
+    }
+  ]
+}
+

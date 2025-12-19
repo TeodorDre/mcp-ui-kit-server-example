@@ -1,0 +1,61 @@
+{
+  "displayName": "AppButton",
+  "description": "Универсальная кнопка с поддержкой loading состояния, различных вариантов оформления и размеров.",
+  "package": "my-ui-kit",
+  "packageAlias": "@my-company/ui-kit",
+  "relativePath": "src/components/elements/AppButton.vue",
+  "absolutePath": "/path/to/ui-kit/src/components/elements/AppButton.vue",
+  "category": "elements",
+  "isIcon": false,
+  "generatedAt": "2025-01-20T12:00:00.000Z",
+  "props": [
+    {
+      "name": "variant",
+      "type": { "name": "string" },
+      "description": "Визуальный вариант кнопки",
+      "required": false,
+      "defaultValue": { "value": "'default'" },
+      "values": ["default", "primary", "secondary", "danger", "ghost"]
+    },
+    {
+      "name": "size",
+      "type": { "name": "string" },
+      "description": "Размер кнопки",
+      "required": false,
+      "defaultValue": { "value": "'medium'" },
+      "values": ["small", "medium", "large"]
+    },
+    {
+      "name": "loading",
+      "type": { "name": "boolean" },
+      "description": "Показывать индикатор загрузки. Блокирует клики.",
+      "required": false,
+      "defaultValue": { "value": "false" }
+    },
+    {
+      "name": "disabled",
+      "type": { "name": "boolean" },
+      "description": "Заблокировать кнопку",
+      "required": false,
+      "defaultValue": { "value": "false" }
+    }
+  ],
+  "events": [
+    {
+      "name": "click",
+      "description": "Клик по кнопке. Не срабатывает при loading или disabled.",
+      "type": { "names": ["MouseEvent"] }
+    }
+  ],
+  "slots": [
+    {
+      "name": "default",
+      "description": "Содержимое кнопки (текст, иконка и т.д.)"
+    },
+    {
+      "name": "icon",
+      "description": "Иконка слева от текста"
+    }
+  ]
+}
+
